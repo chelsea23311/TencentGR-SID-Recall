@@ -124,7 +124,7 @@ python improve_generative_recall.py run --source outputs/prepared --epochs 5 --r
 
 `run` 会做 64 条训练样本的自由生成过拟合检查、小批流程检查、正式训练和固定先验评估。默认不输入动作，启用动作必须加 `--use-actions`。
 
-`--source` 用于指定刚生成的数据目录；省略时会沿用代码中兼容旧实验的 `SOURCE` 路径。新机器应明确指定该参数。
+
 
 
 ### 评估与单用户推理
