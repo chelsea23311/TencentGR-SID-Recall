@@ -1,0 +1,8 @@
+# Local TencentGR scripts only; original GRID dependencies are not required.
+# Tested torch build: 2.5.1+cu121. Select the appropriate torch wheel for your device.
+torch==2.5.1
+numpy==1.26.4
+pyarrow==14.0.2
+scikit-learn==1.4.2
+joblib==1.4.2
+threadpoolctl==3.6.0
